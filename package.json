@@ -1,0 +1,24 @@
+{
+  "name": "codealpha-social-media-platform",
+  "version": "1.0.0",
+  "description": "PulseConnect - Full Stack Mini Social Media Platform built by Debjani Pal (@Paldebjani542) for CodeAlpha Internship (Task 2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Debjani Pal (https://github.com/Paldebjani542)",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "sql.js": "^1.10.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Paldebjani542/CodeAlpha_SocialMediaPlatform.git"
+  },
+  "homepage": "https://github.com/Paldebjani542/CodeAlpha_SocialMediaPlatform#readme"
+}

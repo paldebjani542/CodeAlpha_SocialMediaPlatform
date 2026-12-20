@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseConnect by Debjani Pal | Social Media Platform</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand">PulseConnect <span>by Debjani Pal</span></a>
+      <div class="nav-links">
+        <a href="/" class="active">Home Feed</a>
+        <div id="nav-auth-slot" style="display:flex;gap:16px;align-items:center;"></div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container app-grid">
+    <section>
+      <div class="card" id="composer-card">
+        <h3 style="margin-bottom:12px;">Create a Post</h3>
+        <div id="composer-body"></div>
+      </div>
+
+      <div class="feed-tabs">
+        <button class="tab-pill active" data-feed="all">Explore All</button>
+        <button class="tab-pill" data-feed="following">Following</button>
+      </div>
+
+      <div id="feed-container"></div>
+    </section>
+
+    <aside>
+      <div class="card">
+        <h3 style="margin-bottom:10px;">People to Follow</h3>
+        <div id="users-sidebar"></div>
+      </div>
+
+      <div class="card" style="background:linear-gradient(135deg,#eef2ff,#e0f2fe);border-color:#c7d2fe;">
+        <h4 style="color:#312e81;margin-bottom:6px;">CodeAlpha Internship — Task 2</h4>
+        <p style="font-size:0.86rem;color:#334155;">
+          Full-stack mini social media platform crafted by <strong>Debjani Pal</strong> (@Paldebjani542) featuring user profiles, posts, comments, likes, and follow relationships persisted in SQLite.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    Built by <strong>Debjani Pal</strong> (<a href="https://github.com/Paldebjani542" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;">@Paldebjani542</a>) &bull; CodeAlpha Full Stack Development Internship (Task 2)
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/feed.js"></script>
+</body>
+</html>
